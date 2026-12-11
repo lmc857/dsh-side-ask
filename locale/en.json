@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Quick ask",
+    "description": "A temporary AI Q&A dialog in the session header: ask about a name, a mechanism, or a new technology without interrupting the conversation. Answers are saved, identical questions reuse the saved answer, and bookmarks support folders, tags, and search.",
+    "detail": "docs/DETAIL.md"
+  }
+}
